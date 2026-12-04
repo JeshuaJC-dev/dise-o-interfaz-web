@@ -2,7 +2,7 @@
 
 **Autor:** Jeshua Jamanca Coronel (`JeshuaJC-dev`)  
 **Assignatura:** 0615 Disseny d'Interfícies Web — 2n DAW (26/27)  
-**Web publicada (GitHub Pages):** `https://JeshuaJC-dev.github.io/ra2-jeshua-jamanca/` *(actualitzar amb la URL final en activar Pages)*  
+**Web publicada (GitHub Pages):** [https://jeshuajc-dev.github.io/dise-o-interfaz-web/](https://jeshuajc-dev.github.io/dise-o-interfaz-web/)  
 **Disseny a Figma (Desktop + Mòbil 390 px + Estats de components):** [DAW_JeshuaJamancaCoronel](https://www.figma.com/design/VEAhBQfUi8uLinUOdF8d7z/DAW_JeshuaJamancaCoronel?node-id=0-1)  
 **Exportació original del MCP (sense modificar):** [`mcp-export/`](./mcp-export/)
 
@@ -123,9 +123,17 @@ El CSS parteix de pantalles de **360 px / 390 px** i escala amb **2 breakpoints 
 |---|---|
 | ![Figma Música Desktop](./docs/captures/figma-musica-desktop.png) | ![Web Música Desktop](./docs/captures/web-musica-desktop.png) |
 
-| Disseny a Figma (Mòbil 390 px) | Disseny a Figma (Gires i Tienda Desktop) |
+| Disseny a Figma (Mòbil 390 px) | Prova en mòbil real (Música — iOS Safari) |
 |---|---|
-| ![Figma Música Mòbil](./docs/captures/figma-musica-mobile.png) | ![Figma Tienda Desktop](./docs/captures/figma-tienda-desktop.png) |
+| ![Figma Música Mòbil](./docs/captures/figma-musica-mobile.png) | ![Web Música Mòbil Real](./docs/captures/web-musica-mobile.jpg) |
+
+| Menú mòbil desplegat (mòbil real) | Giras 2026 i Formulari de reserves (mòbil real) |
+|---|---|
+| ![Menú mòbil desplegat](./docs/captures/web-menu-mobile.jpg) | ![Giras mòbil real](./docs/captures/web-giras-mobile.jpg) |
+
+| Tienda oficial (mòbil real) | Formulari de reserves (mòbil real) |
+|---|---|
+| ![Tienda mòbil real](./docs/captures/web-tienda-mobile.jpg) | ![Formulari mòbil real](./docs/captures/web-formulario-mobile.jpg) |
 
 ---
 
