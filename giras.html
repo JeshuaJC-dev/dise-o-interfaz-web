@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YE_ARCHIVE — Giras en directo 2026</title>
+  <meta name="description" content="Fechas de la Gira Mundial de Estadios 2026 en Europa: Madrid, Barcelona, Londres y París.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@900&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="YE_ARCHIVE — Inicio">
+        <span class="brand-accent" aria-hidden="true"></span>
+        <img class="brand-symbol" src="img/ye-logo.svg" alt="" width="37" height="24" aria-hidden="true">
+        <span class="brand-wordmark">_ARCHIVE</span>
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="nav-principal"
+        aria-label="Abrir menú de navegación"
+      >
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="nav-principal" class="site-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Música</a></li>
+          <li><a class="nav-link is-active" href="giras.html" aria-current="page">Giras</a></li>
+          <li><a class="nav-link" href="tienda.html">Tienda</a></li>
+        </ul>
+      </nav>
+
+      <p class="header-tagline">ARCHIVO INDEPENDIENTE / DESDE 2026</p>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- Hero 2D con grid-template-areas reorganizado en móvil -->
+    <section class="hero hero--subtle" aria-labelledby="gira-title">
+      <div class="container tour-hero-grid">
+        <div class="tour-meta-bar">
+          <span class="eyebrow eyebrow--accent">GIRAS 2026 / ETAPA EUROPEA</span>
+          <span class="eyebrow">01 — EL ARCHIVO EN DIRECTO</span>
+        </div>
+
+        <div class="tour-hero-copy">
+          <h1 id="gira-title" class="hero-title">GIRA MUNDIAL DE ESTADIOS</h1>
+          <p class="hero-description">
+            El sonido de una generación. Sin filtros. Sin límites. Una nueva era en directo. Europa, junio de 2026.
+          </p>
+        </div>
+
+        <figure class="tour-hero-media">
+          <img
+            class="tour-hero-img"
+            src="img/gira-estadio.png"
+            alt="Atmósfera de concierto en estadio iluminado durante la gira en directo"
+            width="519"
+            height="354"
+          >
+          <figcaption class="tour-hero-caption">
+            <span class="badge">EN VIVO / 2026</span>
+            <span class="caption-note">CADA NOCHE ES ÚNICA.</span>
+          </figcaption>
+        </figure>
+
+        <div class="tour-stats-bar">
+          <dl class="tour-stats-list">
+            <div class="tour-stat">
+              <dd class="tour-stat-value">12</dd>
+              <dt class="tour-stat-label">CIUDADES</dt>
+            </div>
+            <div class="tour-stat">
+              <dd class="tour-stat-value">850k</dd>
+              <dt class="tour-stat-label">ENTRADAS</dt>
+            </div>
+          </dl>
+          <p class="tour-statement">Una experiencia colectiva. Un momento irrepetible.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fechas de gira con CSS Grid 2D reorganizable por fila -->
+    <section class="section" aria-labelledby="fechas-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="fechas-title" class="section-title">FECHAS DE GIRA</h2>
+          <p class="eyebrow">EUROPA / JUNIO 2026 / 04 CONCIERTOS</p>
+        </div>
+
+        <div class="tour-columns-head" aria-hidden="true">
+          <span>FECHA</span>
+          <span>CIUDAD</span>
+          <span>RECINTO / UBICACIÓN</span>
+          <span class="text-right">ENTRADAS</span>
+        </div>
+
+        <ul class="tour-list">
+          <li class="tour-row animate-card">
+            <time class="tour-date-block" datetime="2026-06-12">
+              <span class="tour-day">12</span>
+              <span class="tour-month-wrap">
+                <span class="tour-month">JUN 2026</span>
+                <span class="tour-weekday">VIERNES</span>
+              </span>
+            </time>
+            <h3 class="tour-city">MADRID</h3>
+            <div class="tour-venue-block">
+              <p class="tour-venue">Metropolitano</p>
+              <p class="tour-country">Madrid, España</p>
+            </div>
+            <div class="tour-action">
+              <a class="btn btn--pill btn--light" href="tienda.html#reservas">
+                <span>COMPRAR ENTRADAS</span>
+                <img src="img/icon-arrow-dark.svg" alt="" width="16" height="16" aria-hidden="true">
+              </a>
+            </div>
+          </li>
+
+          <li class="tour-row animate-card">
+            <time class="tour-date-block" datetime="2026-06-16">
+              <span class="tour-day">16</span>
+              <span class="tour-month-wrap">
+                <span class="tour-month">JUN 2026</span>
+                <span class="tour-weekday">MARTES</span>
+              </span>
+            </time>
+            <h3 class="tour-city">BARCELONA</h3>
+            <div class="tour-venue-block">
+              <p class="tour-venue">Estadi Olímpic</p>
+              <p class="tour-country">Barcelona, Cataluña</p>
+            </div>
+            <div class="tour-action">
+              <a class="btn btn--pill btn--light" href="tienda.html#reservas">
+                <span>COMPRAR ENTRADAS</span>
+                <img src="img/icon-arrow-dark.svg" alt="" width="16" height="16" aria-hidden="true">
+              </a>
+            </div>
+          </li>
+
+          <li class="tour-row animate-card">
+            <time class="tour-date-block" datetime="2026-06-24">
+              <span class="tour-day">24</span>
+              <span class="tour-month-wrap">
+                <span class="tour-month">JUN 2026</span>
+                <span class="tour-weekday">MIÉRCOLES</span>
+              </span>
+            </time>
+            <h3 class="tour-city">LONDRES</h3>
+            <div class="tour-venue-block">
+              <p class="tour-venue">O2</p>
+              <p class="tour-country">Londres, Reino Unido</p>
+            </div>
+            <div class="tour-action">
+              <button type="button" class="btn btn--pill btn--disabled" disabled aria-disabled="true">
+                AGOTADAS
+              </button>
+            </div>
+          </li>
+
+          <li class="tour-row animate-card">
+            <time class="tour-date-block" datetime="2026-06-28">
+              <span class="tour-day">28</span>
+              <span class="tour-month-wrap">
+                <span class="tour-month">JUN 2026</span>
+                <span class="tour-weekday">DOMINGO</span>
+              </span>
+            </time>
+            <h3 class="tour-city">PARÍS</h3>
+            <div class="tour-venue-block">
+              <p class="tour-venue">Accor Arena</p>
+              <p class="tour-country">París, Francia</p>
+            </div>
+            <div class="tour-action">
+              <a class="btn btn--pill btn--light" href="tienda.html#reservas">
+                <span>COMPRAR ENTRADAS</span>
+                <img src="img/icon-arrow-dark.svg" alt="" width="16" height="16" aria-hidden="true">
+              </a>
+            </div>
+          </li>
+        </ul>
+
+        <div class="section-footnote">
+          <p>Horarios en hora local. Entradas sujetas a disponibilidad.</p>
+          <a class="footnote-cta" href="tienda.html#reservas">MÁS CIUDADES PRÓXIMAMENTE ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <a class="brand brand--footer" href="index.html" aria-label="YE_ARCHIVE — Inicio">
+          <img class="brand-symbol" src="img/ye-logo.svg" alt="" width="41" height="26" aria-hidden="true">
+          <span class="brand-wordmark">_ARCHIVE</span>
+        </a>
+        <nav aria-label="Enlaces legales">
+          <ul class="legal-links">
+            <li><a class="legal-link" href="#contenido-principal">Aviso legal</a></li>
+            <li><a class="legal-link" href="#contenido-principal">Privacidad</a></li>
+            <li><a class="legal-link" href="#contenido-principal">Cookies</a></li>
+            <li><a class="legal-link" href="tienda.html#reservas">Contacto ↗</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">
+          © 2026 YE_ARCHIVE. Archivo independiente de fans. Proyecto conceptual. Derechos de sus respectivos titulares.
+        </p>
+        <p class="footer-motto">NO ES PARA TODOS.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

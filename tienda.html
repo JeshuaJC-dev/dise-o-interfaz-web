@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YE_ARCHIVE — Tienda oficial</title>
+  <meta name="description" content="Colección archivo de temporada: ediciones limitadas de hoodies, vinilos y camisetas exclusivas.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@900&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="YE_ARCHIVE — Inicio">
+        <span class="brand-accent" aria-hidden="true"></span>
+        <img class="brand-symbol" src="img/ye-logo.svg" alt="" width="37" height="24" aria-hidden="true">
+        <span class="brand-wordmark">_ARCHIVE</span>
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="nav-principal"
+        aria-label="Abrir menú de navegación"
+      >
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="nav-principal" class="site-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Música</a></li>
+          <li><a class="nav-link" href="giras.html">Giras</a></li>
+          <li><a class="nav-link is-active" href="tienda.html" aria-current="page">Tienda</a></li>
+        </ul>
+      </nav>
+
+      <p class="header-tagline">ARCHIVO INDEPENDIENTE / DESDE 2026</p>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <section class="hero hero--subtle" aria-labelledby="tienda-title">
+      <div class="container store-hero">
+        <div class="tour-meta-bar">
+          <span class="eyebrow eyebrow--accent">TIENDA OFICIAL</span>
+          <span class="eyebrow">02 — EL ARCHIVO DE OBJETOS</span>
+        </div>
+
+        <h1 id="tienda-title" class="hero-title">COLECCIÓN ARCHIVO DE TEMPORADA</h1>
+
+        <div class="store-hero-bottom">
+          <p class="hero-description">
+            Piezas que van más allá de la música. Ediciones limitadas, siluetas esenciales y objetos para una colección que nunca termina.
+          </p>
+          <p class="edition-marker">
+            <span class="edition-dot" aria-hidden="true"></span>
+            <span>LANZAMIENTO 001 / 2026</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galería de productos con repeat(auto-fit, minmax(min(100%, 280px), 1fr)) -->
+    <section class="section" aria-labelledby="coleccion-title">
+      <div class="container">
+        <div class="section-header section-header--divided">
+          <h2 id="coleccion-title" class="eyebrow">LA COLECCIÓN / 03 ARTÍCULOS</h2>
+          <p class="eyebrow">DISEÑADO PARA CONSERVAR.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card product-card animate-card">
+            <div class="product-media">
+              <img
+                class="product-img"
+                src="img/merch-1.png"
+                alt="Yeezus Tour Hoodie en algodón grueso negro lavado"
+                width="410"
+                height="340"
+                loading="lazy"
+              >
+              <span class="badge product-badge">REEDICIÓN</span>
+              <span class="archive-code">YT—001</span>
+            </div>
+            <div class="card-body product-body">
+              <h3 class="card-title">YEEZUS TOUR HOODIE</h3>
+              <p class="product-details">Algodón grueso / Negro lavado</p>
+              <div class="product-footer">
+                <span class="product-price">95€</span>
+                <a class="icon-btn" href="#reservas" aria-label="Reservar Yeezus Tour Hoodie">
+                  <img src="img/icon-arrow-accent.svg" alt="" width="22" height="22" aria-hidden="true">
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card product-card animate-card">
+            <div class="product-media">
+              <img
+                class="product-img"
+                src="img/merch-2.png"
+                alt="Vinilo de 12 pulgadas Graduation Bear edición coleccionista"
+                width="410"
+                height="340"
+                loading="lazy"
+              >
+              <span class="badge product-badge">EDICIÓN LIMITADA</span>
+              <span class="archive-code">GB—002</span>
+            </div>
+            <div class="card-body product-body">
+              <h3 class="card-title">GRADUATION BEAR VINYL</h3>
+              <p class="product-details">Vinilo de 12 pulgadas / Edición de coleccionista</p>
+              <div class="product-footer">
+                <span class="product-price">45€</span>
+                <a class="icon-btn" href="#reservas" aria-label="Reservar Graduation Bear Vinyl">
+                  <img src="img/icon-arrow-accent.svg" alt="" width="22" height="22" aria-hidden="true">
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card product-card animate-card">
+            <div class="product-media">
+              <img
+                class="product-img"
+                src="img/merch-3.png"
+                alt="Camiseta Vultures Heavy Tee en algodón de 240 gramos corte amplio"
+                width="410"
+                height="340"
+                loading="lazy"
+              >
+              <span class="badge product-badge">NOVEDAD</span>
+              <span class="archive-code">VH—003</span>
+            </div>
+            <div class="card-body product-body">
+              <h3 class="card-title">VULTURES HEAVY TEE</h3>
+              <p class="product-details">Algodón de 240 g/m² / Corte amplio</p>
+              <div class="product-footer">
+                <span class="product-price">60€</span>
+                <a class="icon-btn" href="#reservas" aria-label="Reservar Vultures Heavy Tee">
+                  <img src="img/icon-arrow-accent.svg" alt="" width="22" height="22" aria-hidden="true">
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="store-disclaimer">
+          Ediciones limitadas. Precios con IVA incluido. Envíos a Europa.
+        </p>
+      </div>
+    </section>
+
+    <!-- Panel de reservas: Grid 2D + formulario con utilidades Tailwind tematitzades -->
+    <section id="reservas" class="section section--preorder" aria-labelledby="reservas-title">
+      <div class="container">
+        <div class="preorder-panel bg-superficie border border-vora rounded-sm">
+          <div class="preorder-intro">
+            <span class="eyebrow eyebrow--accent">RESERVAS / BOLETÍN</span>
+            <h2 id="reservas-title" class="section-title">NO TE PIERDAS LO PRÓXIMO.</h2>
+            <p class="preorder-description">
+              Déjanos tus datos para acceder antes a las próximas piezas y novedades del archivo.
+            </p>
+          </div>
+
+          <form class="archive-form preorder-form flex flex-col gap-5" novalidate data-form="preorder">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <div class="form-field flex flex-col gap-2">
+                <label class="form-label text-text" for="preorder-nombre">Tu nombre</label>
+                <input
+                  id="preorder-nombre"
+                  name="nombre"
+                  type="text"
+                  required
+                  minlength="2"
+                  autocomplete="name"
+                  placeholder="Nombre completo"
+                  aria-describedby="preorder-nombre-error"
+                  class="form-input w-full bg-fons border border-vora text-text rounded-sm"
+                >
+                <p id="preorder-nombre-error" class="form-error" role="alert" hidden></p>
+              </div>
+
+              <div class="form-field flex flex-col gap-2">
+                <label class="form-label text-text" for="preorder-email">Tu correo electrónico</label>
+                <input
+                  id="preorder-email"
+                  name="email"
+                  type="email"
+                  required
+                  autocomplete="email"
+                  placeholder="Correo electrónico"
+                  aria-describedby="preorder-email-error"
+                  class="form-input w-full bg-fons border border-vora text-text rounded-sm"
+                >
+                <p id="preorder-email-error" class="form-error" role="alert" hidden></p>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--submit w-full">
+              <span>ENVIAR SOLICITUD</span>
+              <img src="img/icon-arrow-light.svg" alt="" width="20" height="20" aria-hidden="true">
+            </button>
+
+            <p class="form-status" role="status" aria-live="polite" hidden></p>
+
+            <p class="privacy-notice">
+              Al enviar la solicitud aceptas la política de privacidad y recibir comunicaciones de YE_ARCHIVE. Puedes darte de baja en cualquier momento.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-top">
+        <a class="brand brand--footer" href="index.html" aria-label="YE_ARCHIVE — Inicio">
+          <img class="brand-symbol" src="img/ye-logo.svg" alt="" width="41" height="26" aria-hidden="true">
+          <span class="brand-wordmark">_ARCHIVE</span>
+        </a>
+        <nav aria-label="Enlaces legales">
+          <ul class="legal-links">
+            <li><a class="legal-link" href="#contenido-principal">Aviso legal</a></li>
+            <li><a class="legal-link" href="#contenido-principal">Privacidad</a></li>
+            <li><a class="legal-link" href="#contenido-principal">Cookies</a></li>
+            <li><a class="legal-link" href="#reservas">Contacto ↗</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">
+          © 2026 YE_ARCHIVE. Archivo independiente de fans. Proyecto conceptual. Derechos de sus respectivos titulares.
+        </p>
+        <p class="footer-motto">NO ES PARA TODOS.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
