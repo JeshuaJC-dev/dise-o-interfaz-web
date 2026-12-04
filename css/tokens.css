@@ -1,0 +1,103 @@
+/* ==========================================================================
+   YE_ARCHIVE — Sistema de disseny (Tokens CSS)
+   Només custom properties. Tots els colors, tipografies i espaiats del lloc
+   es defineixen aquí per rol, amb correspondència directa al Figma d'RA1/RA2.
+   ========================================================================== */
+
+:root {
+  /* --- Colors per rol --- */
+  --color-fons: #070707;              /* Figma: --bg-main */
+  --color-superficie: #121212;        /* Figma: --bg-card */
+  --color-superficie-elevada: #1a1a1a;
+  --color-hero-inici: #671b1b;        /* Gradient hero Música */
+  --color-hero-suau: #200808;         /* Gradient hero Gires / Botiga */
+
+  --color-primari: #d92323;           /* Figma: --accent-red */
+  --color-primari-hover: #b81c1c;
+  --color-primari-actiu: #961616;
+
+  --color-text: #ffffff;              /* Figma: --text-primary */
+  --color-text-secundari: #b8b8b8;    /* Text descriptiu hero */
+  --color-text-suau: #999999;         /* Ajustat des de #888 per garantir contrast WCAG AA */
+  --color-text-invers: #070707;       /* Text sobre botons clars */
+
+  --color-vora: #2a2a2a;              /* Divisors i vores de targetes/inputs */
+  --color-vora-forta: #4a4a4a;        /* Hover en vores */
+
+  /* --- Estats semàntics --- */
+  --color-error: #ff5c5c;             /* Contrast AA sobre fons fosc */
+  --color-error-fons: #2a0f0f;
+  --color-exit: #22c55e;
+  --color-exit-fons: #0f2918;
+  --color-desactivat-fons: #181818;
+  --color-desactivat-text: #767676;
+  --color-focus: #ffffff;
+
+  /* --- Tipografia --- */
+  --font-display: 'Anton', Impact, sans-serif;
+  --font-marca: 'Archivo', system-ui, sans-serif;
+  --font-cos: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Escala tipogràfica coherent (substitueix mides arbitràries del MCP com 14.4px, 19.2px, 29.333px) */
+  --text-xs: 0.75rem;                 /* 12px */
+  --text-sm: 0.875rem;                /* 14px */
+  --text-base: 1rem;                  /* 16px */
+  --text-lg: 1.125rem;                /* 18px */
+  --text-xl: 1.5rem;                  /* 24px */
+  --text-2xl: 2rem;                   /* 32px */
+  --text-3xl: 3rem;                   /* 48px */
+  --text-display: clamp(3rem, 7vw, 6.5rem); /* 48px mòbil -> 104px escriptori */
+
+  --leading-tight: 1.05;
+  --leading-snug: 1.25;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.7;
+
+  --tracking-tight: -0.02em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.04em;
+  --tracking-wider: 0.08em;
+
+  --weight-regular: 400;
+  --weight-bold: 700;
+  --weight-black: 900;
+
+  /* --- Escala d'espaiat (base 4px / 8px) --- */
+  --space-1: 0.25rem;                 /* 4px */
+  --space-2: 0.5rem;                  /* 8px */
+  --space-3: 0.75rem;                 /* 12px */
+  --space-4: 1rem;                    /* 16px */
+  --space-5: 1.25rem;                 /* 20px */
+  --space-6: 1.5rem;                  /* 24px */
+  --space-7: 2rem;                    /* 32px */
+  --space-8: 2.5rem;                  /* 40px */
+  --space-9: 3rem;                    /* 48px */
+  --space-10: 4rem;                   /* 64px */
+  --space-11: 5rem;                   /* 80px */
+  --space-12: 6rem;                   /* 96px */
+
+  /* --- Radis --- */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-pill: 9999px;
+
+  /* --- Vores --- */
+  --border-width: 1px;
+  --border-width-accent: 3px;
+
+  /* --- Layout i accessibilitat --- */
+  --container-max: 1280px;
+  --navbar-height: 88px;
+  --touch-target: 44px;
+
+  /* --- Moviment i transicions (150ms - 300ms) --- */
+  --duration-fast: 150ms;
+  --duration-base: 220ms;
+  --duration-slow: 300ms;
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* --- Capes (z-index) --- */
+  --z-base: 1;
+  --z-sticky: 50;
+  --z-overlay: 100;
+}
